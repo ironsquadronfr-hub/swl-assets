@@ -19,17 +19,37 @@ copy of the mod. A few hundred megabytes cost nothing; a save that no
 longer loads costs a player. Files that nothing in the current code
 references stay anyway, and the manifest marks them.
 
-**2. Never rename or overwrite a file.** TTS caches by URL: an asset changed
-in place reaches everyone who already has it as the *old* file, forever,
-because their cache never asks again. A new version is a **new name** —
-`projector_100mm_isq_v6.unity3d` becomes `..._v7`, never `v6` with different
-bytes. `MANIFEST.csv` records the sha256 of every file precisely so this
-rule can be checked rather than trusted.
+**2. Never rename a file; replace it in place, with `tools/replace.py`.**
+A new version of a file keeps its name, so the folder does not grow with
+every update and nothing that points at the file has to change:
 
-The one exception is a lossless re-encode, where the decoded pixels or values
-are proven identical to the old file: a stale cache then shows exactly the same
-thing. The manifest's sha256 and size are updated in the same commit. This was
-done once, on 2026-11-12, for every JPG, PNG, OBJ and JSON file.
+```
+python3 tools/replace.py <file in assets/> <new version>
+```
+
+The tool copies the new bytes over the old ones and updates the file's line
+in `MANIFEST.csv`: sha256, size, and the `remplace` column (the date of the
+last replacement). It refuses a file of another kind, an image whose size
+changes (unless `--resize`), and identical bytes.
+
+Why the `remplace` column matters: TTS caches by URL and never asks again,
+so a file changed in place would reach everyone who already has it as the
+*old* file, forever. The mod's beta release therefore loads every replaced
+file as `<file>?v=<first 8 characters of its sha256>` — a new address for TTS,
+the same file for GitHub. `loader/build_release.py --store-manifest` adds that
+version everywhere the mod names the file, and
+`loader/check_release_assets.py` refuses a release that misses one. A file
+never replaced keeps its bare address, so nobody downloads it again.
+
+What this does not cover: a copy of the mod that names our files without going
+through that release step — halestom's stable, an old save. There a replaced
+file shows as the old one to a player who has it cached, and as the new one to
+a player who does not, until the change reaches that copy.
+
+A lossless re-encode (decoded pixels or values proven identical to the old
+file) needs no version: a stale cache shows exactly the same thing. This was
+done once, on 2026-11-12, for every JPG, PNG, OBJ and JSON file; such a
+re-encode updates sha256 and size by hand and leaves `remplace` empty.
 
 **3. Every file is listed in `MANIFEST.csv`.** Name, sha256, size, the batch
 it came from, and where it came from originally. A file on disk that is not
@@ -86,6 +106,24 @@ python3 tools/audit_urls.py --deep    # ...and the bytes still hash right
 The fast pass is what belongs on a schedule. HEAD requests lie on some CDNs
 — they answer 200 for files that are gone — so the audit always asks for a
 byte range instead.
+
+## Keeping the repository small
+
+Replacing a file keeps `assets/` the same size, but git keeps every old
+version in the history, and GitHub counts the history: the repository grows
+by the new file at each replacement. GitHub asks for repositories under
+1 GB, and insists from 5 GB on.
+
+`tools/purge_history.sh` measures the old versions the history still holds
+(replaced files, nothing else) and, with `--go`, rewrites the history without
+them. It is a heavy step, run only when the repository nears the size we set
+and only on the maintainer's say:
+
+- the addresses of the current files do not change (the mod serves `main`
+  by name, never a commit), but every commit's id does: every clone must be
+  cloned again, and nothing may point at a commit of this repository;
+- it needs `git filter-repo` (`brew install git-filter-repo`) and a force
+  push of `main`, done by hand after checking the result.
 
 ## Why a repository of its own
 
