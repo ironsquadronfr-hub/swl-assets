@@ -74,8 +74,14 @@ def main():
     # file behind it means an asset went missing before it was ever pushed.
     # Files only: the veil-backdrops folder lives under its own rules and is
     # not in the manifest (see the README).
-    on_disk = {f for f in os.listdir(ASSETS)
-               if f != ".DS_Store" and os.path.isfile(os.path.join(ASSETS, f))}
+    # Sub-folders count too (assets/map/<map>/, 2026-12-01), named by their
+    # path under assets/ as in the manifest; veil-backdrops stays out.
+    on_disk = set()
+    for root, dirs, files in os.walk(ASSETS):
+        dirs[:] = [d for d in dirs if d != "veil-backdrops"]
+        for f in files:
+            if f != ".DS_Store":
+                on_disk.add(os.path.relpath(os.path.join(root, f), ASSETS))
     listed = {r["fichier"] for r in rows}
     drift = False
     for f in sorted(on_disk - listed):

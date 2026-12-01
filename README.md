@@ -71,6 +71,15 @@ change, no manifest line.
 - 16:9, 1920x1080, JPG or PNG, no text and no dark band of its own: the
   band, the logo and the shortcut sheet are drawn on top.
 
+## Maps rebuilt by us: `assets/map/<map>/`
+
+A map we relight and rework (baked light, rebuilt pieces, its effects as Unity
+bundles) keeps all its files in its own folder, for example `assets/map/aldhani/`.
+The three rules hold there as everywhere: never delete, never rename (names
+carry no version number; a rebake replaces each file in place with
+`tools/replace.py`), and every file is in `MANIFEST.csv`, named by its path
+under `assets/` (`map/aldhani/05_battlefield.jpg`).
+
 ## What is in here
 
 | batch | files | what it is |
@@ -81,6 +90,7 @@ change, no manifest line.
 | `isq-map-assets` | 3 | the Imperial Checkpoint marble, recovered from the Wayback Machine, and the POI guide projector (v1, v2) |
 | `flier` | 34 | the Flier rank (2026): the flying vehicle stand in plexiglass (Windows, Mac and Linux bundles, invisible collision twins), the flight rulers and their Maximum Move rings, the Flier order tokens and tray slot, the T-65 X-wing card, and the T-65 model and texture from the TTS X-Wing mod (used with permission) |
 | `featured-maps` | 65 | Featured Map assets rescued off fragile third-party hosts, two that died on Steam, and Geonosis's dust rebuilt |
+| `map-aldhani` | 56 | Aldhani, "Authority is Brittle" relit: baked light on the mat and every piece, the rebuilt destroyed wall, and the Eye of Aldhani (meteor sky, projector and plates; Windows, Mac and Linux bundles) |
 
 The `featured-maps` batch deserves a word. The ten Featured Maps pull 258
 assets, and 196 of those sit on Steam's own CDN — the same host the whole
