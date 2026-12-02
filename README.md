@@ -91,6 +91,7 @@ under `assets/` (`map/aldhani/05_battlefield.jpg`).
 | `flier` | 34 | the Flier rank (2026): the flying vehicle stand in plexiglass (Windows, Mac and Linux bundles, invisible collision twins), the flight rulers and their Maximum Move rings, the Flier order tokens and tray slot, the T-65 X-wing card, and the T-65 model and texture from the TTS X-Wing mod (used with permission) |
 | `featured-maps` | 65 | Featured Map assets rescued off fragile third-party hosts, two that died on Steam, and Geonosis's dust rebuilt |
 | `map-aldhani` | 56 | Aldhani, "Authority is Brittle" relit: baked light on the mat and every piece, the rebuilt destroyed wall, and the Eye of Aldhani (meteor sky, projector and plates; Windows, Mac and Linux bundles) |
+| `table-trim` | 6 | the leather laid over the table's blue glass strips, picked on the computer screen (Tools, Table edges): black leather (12-inch tile) and the same leather worn by decades in a barn (one 72-inch image), each with its normal map and its bowed strip |
 
 The `featured-maps` batch deserves a word. The ten Featured Maps pull 258
 assets, and 196 of those sit on Steam's own CDN — the same host the whole
