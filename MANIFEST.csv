@@ -128,8 +128,8 @@ import-toast-track.png,0c88998a4879fbb33d72d65be78838f937d74e637233aa92767399868
 incognito_v2.jpg,8d715a1698e4f7ede3f1a9a347fe2acdb20be8cf4b358fc10c34edd258e39b84,138803,isq-token-assets,iron-squadron,
 incognito_v2.obj,96b1cec66a38964c6f4274f442dd5882a8afa9666c69777d82f2ea867a015534,10738,isq-token-assets,iron-squadron,
 iron_squadron_logo_v2.png,55043e19839ffe5202cb4f6313c2c242c8d896833febfd5062407bfb2f89fbe8,6386,isq-overlay-assets,iron-squadron,
-kashyyyk_defenders_leader_model_metal_v1.unity3d,8882876e4bb6006a0584cbc24fe87662970298b0b5ea96c8437d00e6d1d1fde6,618508,isq-metal-rebuilds,iron-squadron,2026-12-16
-kashyyyk_defenders_model_metal_v1.unity3d,d41fecfa983492a380e2f5cb3684b9f1ea70ba1f658f2c88a77edd9287f455be,621336,isq-metal-rebuilds,iron-squadron,2026-12-16
+kashyyyk_defenders_leader_model_metal_v1.unity3d,5f17fe6dbdbd8a4f4b451a736c6b92d58bf3f163aff04cf5fee7accfbf96d5c7,2836772,isq-metal-rebuilds,iron-squadron,2026-12-18
+kashyyyk_defenders_model_metal_v1.unity3d,68d0c0109b1a7a6f9bb3e585c9fb65c43b2a4f64cdea8b3dc0d6dafae7812565,2447680,isq-metal-rebuilds,iron-squadron,2026-12-18
 lando_metal_v1.unity3d,6713e44f4f32bf0bd449ba71d236c35eefe4b5e2601381f35c88992d2b4e1eb6,420727,isq-metal-rebuilds,iron-squadron,
 logray_model_metal_v1.unity3d,99196f89cf59e6d1d8f8ad125402946c6ef6247d18d79fcc21f78ce520cd10b0,1000080,isq-metal-rebuilds,iron-squadron,
 los-panel-pill.png,92cc5c0387d930863f9657ef4fbea1bb2b3ccade84003c27c6eb9f9f4c218407,5150,isq-overlay-assets,iron-squadron,
@@ -251,9 +251,9 @@ ursawren_metal_v1.unity3d,d668490ed35dc59731e5862694775ccb8f814e53f7c19ea91f0899
 viper_metal_v1.unity3d,5529a2f70c0168433e8deb69a7c1ee307c480593b8f6f0c17806ec168ae2a8f9,329704,isq-metal-rebuilds,iron-squadron,
 waxer_metal_v1.unity3d,81d590d95438167f5ab42320ac8aa3b2fe052479b68c982d939f4304667baed2,1616005,isq-metal-rebuilds,iron-squadron,
 wicket_model_metal_v1.unity3d,d7d7e4ef1f6ee5592f59bd07d1ad050ab653fecfe2e33064f8d7a18967822540,890812,isq-metal-rebuilds,iron-squadron,
-wookiee_chieftain_model_metal_v1.unity3d,32bcc3b657f7296e3bb6c4691b6017af4cc99776272232fb16824a12359dc8c5,304746,isq-metal-rebuilds,iron-squadron,2026-12-16
+wookiee_chieftain_model_metal_v1.unity3d,9ae010a60b584209614b608b85bd68543aa5f579d111a656d700ae8fd37a7129,2486129,isq-metal-rebuilds,iron-squadron,2026-12-18
 wookiee_warriors_battle_shield_model_metal_v1.unity3d,a51dc0b60dee493f1588030a464f4482a96e575154d26883153685fc102cbfdb,455268,isq-metal-rebuilds,iron-squadron,
-wookiee_warriors_long_gun_wookiee_model_metal_v1.unity3d,f1a15a23337ad15584ccaa708f2d35f31d5bf5ba8b62a9405d87c81647d9ffb0,619346,isq-metal-rebuilds,iron-squadron,2026-12-16
+wookiee_warriors_long_gun_wookiee_model_metal_v1.unity3d,3b8569845f005dbb38394f7486dfc3f8d2828fe7c0d440982c332a59961a52af,2365401,isq-metal-rebuilds,iron-squadron,2026-12-18
 wrecker_model_metal_v1.unity3d,0ab5141f8f2b8782a2fec826958c65d4ac20d2426f8d495c4459c573e9e8d50d,553329,isq-metal-rebuilds,iron-squadron,
 yoda_metal_v1.unity3d,6499712dd60ab304f2ea17817e6ae544b22ba7baf6e2f6b9c4dfc9eb35b04bcf,2125381,isq-metal-rebuilds,iron-squadron,2026-12-16
 geonosis_dust_v1.unity3d,a6e90f554a2650b5529eb86b7ad061281dfd6546361b2fa4385fd0943871bf09,82037,featured-maps,iron-squadron (recreation of http://infinitebucket.com/tts/scenesystem/dust.unity3d),
@@ -294,11 +294,11 @@ wound_v2_s8.jpg,04879068995591ccd42ed3bc12725483f459e340fe9ed165050a9af5330903e8
 wound_v2.obj,8ee5e7492c71f7213a039bf6a2dcce71b55b1e6817a07ba794ca59d85cdaf682,9277,isq-token-assets,iron-squadron (artwork by takras),
 aa5_scan_metal_v2.unity3d,3d8a6bca917b791715716229ce99839a92fba44a1bb46cc4befffed10361b190,1989316,isq-metal-rebuilds,iron-squadron (aa5_scan_metal_v1.unity3d with OpenGL added),2026-12-16
 aa5_scan_shadow_metal_v2.unity3d,a76543521ec995c2694fe24110cb77f4ad12dda41a4e3fe2ccab6391c3b16c38,1988505,isq-metal-rebuilds,iron-squadron (aa5_scan_shadow_metal_v1.unity3d with OpenGL added),2026-12-16
-ahsoka_metal_v2.unity3d,11fc259ffdfb388ef660e281c08210ec461e9493045bc16a0ac6e3f4e1e7e503,422686,isq-metal-rebuilds,iron-squadron (ahsoka_metal_v1.unity3d with OpenGL added),2026-12-16
-arc_2_metal_v2.unity3d,76e2aabab3aaf1c1c0cd3f4f56198e843d1a6eb7a8d65eb32bdf2903c2be38ea,327452,isq-metal-rebuilds,iron-squadron (arc_2_metal_v1.unity3d with OpenGL added),2026-12-16
-arc_3_metal_v2.unity3d,466bb9abaf9b0e89d180a202ae03fdbbe4b344ddaf26473ba913516ad930b36e,330626,isq-metal-rebuilds,iron-squadron (arc_3_metal_v1.unity3d with OpenGL added),2026-12-16
-arc_dc15x_metal_v2.unity3d,dd23019ba78206cbaedb4dd67aa78d7c464882ea959d4b14df707654e3907990,320665,isq-metal-rebuilds,iron-squadron (arc_dc15x_metal_v1.unity3d with OpenGL added),2026-12-16
-assajventress_metal_v2.unity3d,b440a22ebbc65ed89e39ba70e4a0b5bc28728d32a90b6b9bcce29887f8636ecd,290565,isq-metal-rebuilds,iron-squadron (assajventress_metal_v1.unity3d with OpenGL added),2026-12-16
+ahsoka_metal_v2.unity3d,1a7f1fa7849b6322868f2f92df981e58b746eff4b107003ff788f598a33aae99,2764873,isq-metal-rebuilds,iron-squadron (ahsoka_metal_v1.unity3d with OpenGL added),2026-12-18
+arc_2_metal_v2.unity3d,efa86d7008f7d1faa89a905dd9d8cbe228dd524056344007ee4767bd00df981b,1912914,isq-metal-rebuilds,iron-squadron (arc_2_metal_v1.unity3d with OpenGL added),2026-12-18
+arc_3_metal_v2.unity3d,9ae446109b2d5f6bf58887345d2949d486d76d2c2a9618c64db1eefcfffcb772,2014118,isq-metal-rebuilds,iron-squadron (arc_3_metal_v1.unity3d with OpenGL added),2026-12-18
+arc_dc15x_metal_v2.unity3d,b572fb964e559039afaa82e373e3ac1023e9a8cb64854516a5dede90fd1619f8,1968016,isq-metal-rebuilds,iron-squadron (arc_dc15x_metal_v1.unity3d with OpenGL added),2026-12-18
+assajventress_metal_v2.unity3d,e123b892b3aa938cf77d28b5e3099e5db1744e9b1338218347b47c67cc7568c9,2307583,isq-metal-rebuilds,iron-squadron (assajventress_metal_v1.unity3d with OpenGL added),2026-12-18
 atrt_gar_metal_v2.unity3d,4293abcd6b0ba1a1def697c6ae9b7ac0604b90394bf6fb17912e36d20e614ac3,421061,isq-metal-rebuilds,iron-squadron (atrt_gar_metal_v1.unity3d with OpenGL added),2026-12-16
 black_sun_enforcers_mat_metal_v2.unity3d,2a7533040183c29c6455fb237fbe92f4cb05baa44bb7fa92e66d5505740fa24d,530943,isq-metal-rebuilds,iron-squadron (black_sun_enforcers_mat_metal_v1.unity3d with OpenGL added),
 black_sun_vigo_model_metal_v2.unity3d,c81275b8c4fe5da35a7b31ab1909d75e49b9885ee0d432c8193a0a33502b7d8d,515660,isq-metal-rebuilds,iron-squadron (black_sun_vigo_model_metal_v1.unity3d with OpenGL added),
@@ -444,7 +444,7 @@ ursawren_metal_v2.unity3d,80b2dfdea4a04e0ea7fe41d581aed342d5a1f1a32c36c8cf84ed30
 viper_metal_v2.unity3d,f9e830d9752e5cb8c1af0c6e1e8fb1f75b1b72e23d55ecc42201dfeb84f3dc1c,171509,isq-metal-rebuilds,iron-squadron (viper_metal_v1.unity3d with OpenGL added),2026-12-16
 waxer_metal_v2.unity3d,9971b446b2a3fa60e4fc668e0953bbfe245de65166adafdc1c00bb59848c9a35,1470361,isq-metal-rebuilds,iron-squadron (waxer_metal_v1.unity3d with OpenGL added),2026-12-16
 wicket_model_metal_v2.unity3d,9d9d0f6562b3a094f40cce25d9993c2417855b4e04838ae4d233d8474ab877f6,732188,isq-metal-rebuilds,iron-squadron (wicket_model_metal_v1.unity3d with OpenGL added),2026-12-16
-wookiee_warriors_battle_shield_model_metal_v2.unity3d,9e6a15266461cac1329d9c910e45a1bb0dc1dbd966c3a15b90940cde96d00a7c,297203,isq-metal-rebuilds,iron-squadron (wookiee_warriors_battle_shield_model_metal_v1.unity3d with OpenGL added),2026-12-16
+wookiee_warriors_battle_shield_model_metal_v2.unity3d,296f94327c261be795479899d43c88fcfb0224f26adc3c85341f6883cd74cafa,2716945,isq-metal-rebuilds,iron-squadron (wookiee_warriors_battle_shield_model_metal_v1.unity3d with OpenGL added),2026-12-18
 wrecker_model_metal_v2.unity3d,5995edfebda3afd931e2f58bf3a54dd88a813f525902345fae96866df20a9b58,396734,isq-metal-rebuilds,iron-squadron (wrecker_model_metal_v1.unity3d with OpenGL added),2026-12-16
 suppression_v2_s9.jpg,a0041c3319863a487305ad8abaabe61d257da2a21d845799dc8db4f80cecc577,88964,isq-token-assets,iron-squadron (artwork by takras; numbers 9-20 added in Elektra Medium Pro Bold),
 suppression_v2_s10.jpg,5e66c2dca22459c5b8e029acb167f353f30e37366452125c68e9217a977e903b,90158,isq-token-assets,iron-squadron (artwork by takras; numbers 9-20 added in Elektra Medium Pro Bold),
@@ -506,13 +506,13 @@ fdd54034c79492da7784.png,fdd54034c79492da77842f69422f4818442fcea3da67730457a8243
 a5d2b0f4f542b5fe3c5b.obj,a5d2b0f4f542b5fe3c5bda5effedef23dfa75a4d9e7e917bf1b11116c358cf54,75002,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457669798/3B337900892D839BDBC3EBF2A5CC9EC87DDBFED1/,
 ea257a2512f48b4c1f3a.obj,ea257a2512f48b4c1f3a46399555fd7315e7ef26c6f071aa02ecadc801c75c1f,5983,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457670155/6727179496A9F397E953AAA3268C6CC6444598DF/,
 2b53d3e3a73ddc194e0e.obj,2b53d3e3a73ddc194e0e51b697ecaceb627926a8af1d0522fb7935fa8fe59965,5947,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457670521/DAD6653F422046BD6BC4360FE18C96927D5F4C44/,
-b148583a50f95a8e1609.unity3d,66750e4a0eea6e0b8b6f167719d0b6bb15242defbc8aeadcce905c3af4a07359,588604,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457799750/AE83DC038BA8AAF48678D07E1F9734D4A9944C1D/,2026-12-16
+b148583a50f95a8e1609.unity3d,487f08585bfb0e7ca856484ebc9920c97b42bc03748468ead3e8335a5648a7c8,2197223,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457799750/AE83DC038BA8AAF48678D07E1F9734D4A9944C1D/,2026-12-18
 3b71c4524335364dad7e.unity3d,3b71c4524335364dad7e7298e72d556e9f10421e003c633ad8496efb680272ba,170289,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457800134/88E2FEC812AD5E7B7570836120992252AC758BF8/,
 ed39256500ffd2df37b6.unity3d,ed39256500ffd2df37b63464eb24d1a9e515f1df0b9e80c24ca08b45491bd724,173343,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457800538/06BBAAAAC7FB68DAA9351F12008475068A96BFFB/,
 8a75ae7a7880e8f62f55.unity3d,8a75ae7a7880e8f62f55bb96c49dece7cab281c2990632005b50ce988f8f6a8e,168738,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457800878/34EC84D7ECD99E073417866A9BEC4288E00F5359/,
 e3161fc2d6036dff7faa.unity3d,e3161fc2d6036dff7faa4a7bb102f13b4a53d873e5015aab1f1fd9e3c871fec6,144684,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457801321/CED1CD80F307683E79B9A4ED87CECAED7C070EBF/,
 d8b7dc73c449a5f643e3.unity3d,d8b7dc73c449a5f643e3b689ff4545c3ed15426fa05ddc6bd8f42bd806d9987a,119514,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457802221/506D704E232C1BFD85F063A24EBF24C5914C2C40/,
-7d7117ae0fdacb490484.unity3d,36df05f04084c92b39d8dcc2a726fc46171b929679d3107e90901dcdc34c9d46,587577,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457802621/01F605D855048F823A0ECA6C46D2A62B56C04124/,2026-12-16
+7d7117ae0fdacb490484.unity3d,34b74a3622ecb7ce4fed4d86451725416004ea3bb69b7d50d6968bd7240cd599,1996821,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457802621/01F605D855048F823A0ECA6C46D2A62B56C04124/,2026-12-18
 0e1810e228578c3566ee.unity3d,5d685f45c39e5d1e5a081243e0c1b7d9ecf55d032e44eea96546360cfb0de782,847666,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457845802/AE70766EAA85C875B023FB980A5A5CEEFB98B1D9/,2026-12-16
 639052d14b97ffd3ddde.unity3d,84bcfed13388b2e07b4657b1f3dafb3048f641ea7ea5be1b7cd71d368d828fa5,848931,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457846188/D7F348E890430AA319DDDFA513D99DC2783ECF91/,2026-12-16
 f32cd49d494c45e18044.unity3d,80e0b155b09908e8da91c99f2b7cd695365052e82eeac4eca24f01dcd0bed302,524319,rapatriement-2026-11,https://steamusercontent-a.akamaihd.net/ugc/1009315641457846574/F169D9E2E45B73D1E21B17E32D3B4B4D9AACB196/,2026-12-16
@@ -2765,3 +2765,15 @@ computer_card_soft_tl.png,1dc9ba9bbe913838a2e4fa47d9b7e53c0fc281430c763b387c7b7b
 computer_card_soft_tr.png,bcb96916ab13ad7d74fc7961f6e1341fb8ef804cd09b642e16d308a2f36a03f8,1088,computer-screen,iron-squadron,
 computer_card_soft_br.png,f8ac051ba5f273f386cfec34ee8666b067569bf982ac817405e64e9ad601929f,1028,computer-screen,iron-squadron,
 computer_card_soft_bl.png,400ff504b7b27653e14ae58eb3d99138448803ec8f1270ae74babc4e368ed93c,1105,computer-screen,iron-squadron,
+rayan_cluke_v1.unity3d,2f78b7d4bdf829246ea91f528acb975b0ce96a0ae5206a8c097a0c4fa6dd6c16,2145886,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_opluke_v1.unity3d,c2450d5f567e93c36f85de652b6fc44548f6988783e9a87b4fa853dc96fd76c5,2133371,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_leia_v1.unity3d,ee14abde3ec6051b1c081a14719bb06f2baad9c89bc558d57af9e7aa1ac2901a,2147078,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_han_reb_v1.unity3d,7b04c0c43f087368aa7616e447d4b09bd46dc2ab0ce3c36686b8516435d2ce99,2183139,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_han_merc_v1.unity3d,3b5f772189a78f9b96c411693077db58f21791b77da13d000e7098b4b147b43b,1791754,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_chewie_reb_v1.unity3d,7717bacc2aeb70f4aa904682db084a794206be6085ae029b29909c27de62ef6c,2019689,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_chewie_merc_v1.unity3d,af1cf98e62e62558c11e00510acccb91af651102ef847fd9eb25a5f72b379399,2035231,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_obiwan_v1.unity3d,fa14ad2ddbaa5ef4582a4593098b96b1d349015ee43e459b4297b6d8aedda93b,2065161,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_grievous_v1.unity3d,b09826cd7cf6f38979239b4b468ebab220229986748e2ae5fcbf4b1fb91d7b79,2263503,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_wookiee_melee_leader_v1.unity3d,9ee1590dc6e591ea9f78f5bf7ef3ba3a9f1ed20ece2bf30ee0db10b29df377ff,2590785,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_wookiee_melee_v1.unity3d,ff64ddc3eb1fbc2576c40dde251804746d752862b088026f026bdfcfca324d1b,2380806,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
+rayan_wookiee_bowcaster_v1.unity3d,4dc50857a464ec5549825287ef5d63f639658c36cc64ba86525603d81f2c5369,2735239,figurines-rayan-2026-12-18,"TsoullRayan (envoi du 18/12/2026), chaine figurines TTS 2.0",
